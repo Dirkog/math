@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Lab | Mathematical Visualization</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <div class="logo"><span>∫</span> black.lab <span>dx</span></div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="kv_sum.html">Квадрат суммы</a>
+        </nav>
+    </header>
+
+    <div class="kv">
+        <div class="viz-wrap">
+            <div class="big-square">
+                <span class="label top-a">a</span>
+                <span class="label top-b">b</span>
+                <span class="label left-a">a</span>
+                <span class="label left-b">b</span>
+                
+                <div class="divider-v"></div>
+                <div class="divider-h"></div>
+                
+                <div class="part a2">a²</div>
+                <div class="part ab1">ab</div>
+                <div class="part ab2">ab</div>
+                <div class="part b2">b²</div>
+            </div>
+        </div>
+
+        <div class="right-text">
+            <ul>
+                <li>Верхний левый: квадрат a×a = a²</li>
+                <li>Нижний правый: квадрат b×b = b²</li>
+                <li>Верхний правый + нижний левый: два прямоугольника a×b = ab каждый</li>
+            </ul>
+        </div>
+        <p class="left-text">Квадрат со стороной (a+b). Разбиваем его вертикальной и горизонтальной линиями на 4 части.</p>
+        <p class="bottom-text">Площадь всего квадрата равна сумме площадей частей: (a+b)² = a² + 2ab + b²</p>
+    </div>
+</div>
+<div class="more">
+    <div class="zag">О создателе формулы</div>
+    <div class="more-content">
+        <p>Формула (a+b)²=a²+2ab+b² впервые появляется в книге II «Начал» Евклида (около 300 г. до н.э.). Евклид не записывал её в привычном алгебраическом виде — у него не было буквенных обозначений. Вместо этого он доказывал геометрически: квадрат на целом отрезке равен сумме квадратов на частях плюс два прямоугольника.
+        Алгебраическая запись появилась намного позже, в эпоху Возрождения, когда Франсуа Виет ввёл буквенные обозначения для неизвестных (1591). Но сама идея — увидеть формулу в площадях фигур — принадлежит греческим геометрам.</p>
+        <div class="more-img">
+            <img src="../static/images/Euqlid.jpg" alt="Евклид">
+        </div>
+    </div>
+</div>
+<footer>
+        <div class="info-panel">
+            <p>© 2026 · Лаборатория вычислительной визуализации</p>
+            <p><a href="#">методология</a> | <a href="#">инженерный подход</a></p>
+        </div>
+        <p>2026 Все права защищены</p>
+    </footer>
+</body>
+</html>
